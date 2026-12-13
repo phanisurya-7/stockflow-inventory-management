@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "lifecycle",
+  "quality": "showcase",
+  "startedAt": "2026-12-13T17:07:51.416Z",
+  "specification": {
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\.archify\\lifecycle-stockflow-20261213-223300\\candidate.json",
+    "sha256": "de146cfe90a26e17abf14eccaf9a2d6c4f837a12974770a2f9bc3f919ceebc90",
+    "bytes": 5697
+  },
+  "artifact": {
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+    "sha256": "cb29d53c008899d8349fe1fd84838944df80c99fc7d625d96ef65a06a799a5f5",
+    "bytes": 954702
+  },
+  "stages": {
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "lifecycle",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\.archify\\lifecycle-stockflow-20261213-223300\\candidate.json",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+        "--quality",
+        "showcase",
+        "--repo-root",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "de146cfe90a26e17abf14eccaf9a2d6c4f837a12974770a2f9bc3f919ceebc90",
+          "bytes": 5697
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 1350,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "lifecycle",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\.archify\\lifecycle-stockflow-20261213-223300\\candidate.json",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+        "--quality",
+        "showcase",
+        "--repo-root",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "6e7ceb99-5034-4154-adad-a0b0a86bf9c0",
+        "ok": true,
+        "command": "deliver",
+        "type": "lifecycle",
+        "input": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\.archify\\lifecycle-stockflow-20261213-223300\\candidate.json",
+        "output": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+        "specification": {
+          "sha256": "de146cfe90a26e17abf14eccaf9a2d6c4f837a12974770a2f9bc3f919ceebc90",
+          "bytes": 5697
+        },
+        "artifact": {
+          "sha256": "cb29d53c008899d8349fe1fd84838944df80c99fc7d625d96ef65a06a799a5f5",
+          "bytes": 954702
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "evidence": {
+          "verified": true,
+          "repository": "https://github.com/phanisurya-7/stockflow-inventory-management",
+          "revision": "10868337f8cc10ed7d87b1ae609a2aeb227cb35b",
+          "references": 14
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 488,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+        "artifact": {
+          "sha256": "cb29d53c008899d8349fe1fd84838944df80c99fc7d625d96ef65a06a799a5f5",
+          "bytes": 954702
+        },
+        "checks": [
+          {
+            "name": "single_svg",
+            "ok": true,
+            "details": [
+              "found 1 <svg> block(s)"
+            ]
+          },
+          {
+            "name": "finite_svg",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "orthogonal_arrows",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "label_route_clearance",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_crossings",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_corridors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "container_border_runs",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "route_rhythm",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "legend_clearance",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "metrics": {
+            "properCrossings": 0,
+            "resolvedCrossovers": 5,
+            "ambiguousCorridors": 0,
+            "arrowheadCollisions": 0,
+            "containerBorderRuns": 0,
+            "labelRouteClearanceIssues": 0,
+            "labelCanvasOverflowIssues": 0,
+            "minLabelRouteClearance": 11,
+            "desktopReadabilityIssues": 0,
+            "viewportHeightIssues": 0,
+            "minProjectedNodeTextPx": 6.75,
+            "maxBends": 2,
+            "routesOverSuggestedBends": 0,
+            "maxStretch": 1.455,
+            "routesOverSuggestedStretch": 2,
+            "minSegmentPx": 30,
+            "minInteriorSegmentPx": 181,
+            "shortSegmentCount": 0,
+            "shortEndpointSegmentCount": 0,
+            "shortInteriorSegmentCount": 0,
+            "microSegmentCount": 0
+          },
+          "suggestedLimits": {
+            "bendsPerRelationship": 2,
+            "stretch": 1.35,
+            "segmentPx": 16,
+            "microSegmentPx": 8
+          },
+          "routeReview": {
+            "crossings": [
+              {
+                "left": {
+                  "id": "t-create-low",
+                  "from": "draft_form",
+                  "to": "low_stock",
+                  "label": "0 &lt; qty &lt;= limit",
+                  "collectionIndex": 1,
+                  "artifactIndex": 2
+                },
+                "right": {
+                  "id": "t-out-healthy",
+                  "from": "out_of_stock",
+                  "to": "healthy_stock",
+                  "label": "restock",
+                  "collectionIndex": 9,
+                  "artifactIndex": 10
+                },
+                "point": [
+                  384,
+                  136
+                ]
+              },
+              {
+                "left": {
+                  "id": "t-create-low",
+                  "from": "draft_form",
+                  "to": "low_stock",
+                  "label": "0 &lt; qty &lt;= limit",
+                  "collectionIndex": 1,
+                  "artifactIndex": 2
+                },
+                "right": {
+                  "id": "t-healthy-delete",
+                  "from": "healthy_stock",
+                  "to": "deleted",
+                  "label": "DELETE",
+                  "collectionIndex": 14,
+                  "artifactIndex": 15
+                },
+                "point": [
+                  358,
+                  136
+                ]
+              },
+              {
+                "left": {
+                  "id": "t-create-out",
+                  "from": "draft_form",
+                  "to": "out_of_stock",
+                  "label": "qty == 0",
+                  "collectionIndex": 2,
+                  "artifactIndex": 3
+                },
+                "right": {
+                  "id": "t-healthy-delete",
+                  "from": "healthy_stock",
+                  "to": "deleted",
+                  "label": "DELETE",
+                  "collectionIndex": 14,
+                  "artifactIndex": 15
+                },
+                "point": [
+                  358,
+                  64
+                ]
+              },
+              {
+                "left": {
+                  "id": "t-create-out",
+                  "from": "draft_form",
+                  "to": "out_of_stock",
+                  "label": "qty == 0",
+                  "collectionIndex": 2,
+                  "artifactIndex": 3
+                },
+                "right": {
+                  "id": "t-low-delete",
+                  "from": "low_stock",
+                  "to": "deleted",
+                  "label": "DELETE",
+                  "collectionIndex": 15,
+                  "artifactIndex": 16
+                },
+                "point": [
+                  912,
+                  88
+                ]
+              },
+              {
+                "left": {
+                  "id": "t-out-healthy",
+                  "from": "out_of_stock",
+                  "to": "healthy_stock",
+                  "label": "restock",
+                  "collectionIndex": 9,
+                  "artifactIndex": 10
+                },
+                "right": {
+                  "id": "t-low-delete",
+                  "from": "low_stock",
+                  "to": "deleted",
+                  "label": "DELETE",
+                  "collectionIndex": 15,
+                  "artifactIndex": 16
+                },
+                "point": [
+                  653,
+                  112
+                ]
+              }
+            ],
+            "detours": [
+              {
+                "relationship": {
+                  "id": "t-healthy-delete",
+                  "from": "healthy_stock",
+                  "to": "deleted",
+                  "label": "DELETE",
+                  "collectionIndex": 14,
+                  "artifactIndex": 15
+                },
+                "bends": 2,
+                "stretch": 1.39,
+                "directCorridorBlockers": [
+                  {
+                    "id": "low_stock",
+                    "label": "Low Stock",
+                    "box": [
+                      564,
+                      190,
+                      152,
+                      64
+                    ]
+                  },
+                  {
+                    "id": "out_of_stock",
+                    "label": "Out of Stock",
+                    "box": [
+                      802,
+                      190,
+                      168,
+                      64
+                    ]
+                  }
+                ]
+              },
+              {
+                "relationship": {
+                  "id": "t-low-delete",
+                  "from": "low_stock",
+                  "to": "deleted",
+                  "label": "DELETE",
+                  "collectionIndex": 15,
+                  "artifactIndex": 16
+                },
+                "bends": 2,
+                "stretch": 1.455,
+                "directCorridorBlockers": [
+                  {
+                    "id": "out_of_stock",
+                    "label": "Out of Stock",
+                    "box": [
+                      802,
+                      190,
+                      168,
+                      64
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "leadingSpace": {
+            "measured": false,
+            "reviewSuggested": false
+          },
+          "desktopReadability": {
+            "budgetBasis": "legacy-930",
+            "readerContract": "declared-wide-v1",
+            "availableDiagramWidth": 930,
+            "actualBudgetPx": 930,
+            "limit": "legacy",
+            "requestedTargetPx": null,
+            "requestedTargetMet": null,
+            "hardFloorPx": 6,
+            "hardFloorMet": true,
+            "minimumOwner": {
+              "kind": "node",
+              "id": "draft_form"
+            },
+            "minimumSourceTextPx": 9,
+            "minimumProjectedTextPx": 6.75,
+            "semanticTextCount": 33
+          },
+          "issues": []
+        },
+        "provenance": "current",
+        "deliveryReceiptId": "6e7ceb99-5034-4154-adad-a0b0a86bf9c0"
+      }
+    },
+    "browser-check": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": 8512,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "browser-check",
+        "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+        "--json",
+        "--require-provenance"
+      ],
+      "execution": "in-process",
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "browser-check",
+        "evidenceKind": "automated-browser",
+        "status": "fail",
+        "visualReview": "not-requested",
+        "provenance": "current",
+        "deliveryReceiptId": "6e7ceb99-5034-4154-adad-a0b0a86bf9c0",
+        "artifact": {
+          "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+          "sha256": "cb29d53c008899d8349fe1fd84838944df80c99fc7d625d96ef65a06a799a5f5",
+          "bytes": 954702
+        },
+        "state": {
+          "detail": "read",
+          "motion": "still"
+        },
+        "chrome": {
+          "status": "available",
+          "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        "diagnostics": [
+          {
+            "code": "viewer/temp-cleanup-incomplete",
+            "severity": "error",
+            "message": "Browser cleanup could not safely finish; inspect the reported retained path.",
+            "subject": {
+              "artifact": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html"
+            },
+            "evidence": {
+              "reason": "Chrome did not exit; retained temporary profile \"C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8\".",
+              "retainedDirectory": "C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8"
+            },
+            "supportedFixes": [
+              "resolve the reported process or filesystem failure; verify directory ownership before manual cleanup"
+            ]
+          }
+        ],
+        "containment": {
+          "status": "fail",
+          "policy": "fit-or-reader-declared-readable-vertical-scroll",
+          "viewports": []
+        },
+        "themeStates": {
+          "status": "fail",
+          "viewports": []
+        },
+        "readability": {
+          "status": "fail",
+          "minimumProjectedNodeTextPx": 6,
+          "viewports": []
+        },
+        "viewerChrome": {
+          "status": "fail",
+          "viewports": []
+        },
+        "captures": {
+          "status": "not-requested",
+          "screenshots": [],
+          "contactSheet": null
+        },
+        "sidecars": {
+          "receipt": "lifecycle.browser-check.json",
+          "files": []
+        },
+        "error": "Chrome did not exit; retained temporary profile \"C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8\"."
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "viewer/temp-cleanup-incomplete",
+      "severity": "error",
+      "message": "Browser cleanup could not safely finish; inspect the reported retained path.",
+      "subject": {
+        "artifact": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html"
+      },
+      "evidence": {
+        "reason": "Chrome did not exit; retained temporary profile \"C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8\".",
+        "retainedDirectory": "C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8"
+      },
+      "supportedFixes": [
+        "resolve the reported process or filesystem failure; verify directory ownership before manual cleanup"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.finalize.json",
+    "summaryReceipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "browser-check",
+  "finishedAt": "2026-12-13T17:08:02.820Z",
+  "durationMs": 11404,
+  "update": {
+    "status": "unavailable",
+    "installedVersion": null,
+    "availableVersion": null,
+    "releaseNotes": null,
+    "checkedAt": null,
+    "source": null,
+    "noticeRequired": false,
+    "noticeText": null,
+    "reason": "cache-valid"
+  }
+}

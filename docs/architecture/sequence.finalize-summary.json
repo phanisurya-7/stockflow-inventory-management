@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "sequence",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\.archify\\sequence-stockflow-20261213-223300\\candidate.json",
+    "sha256": "d7101669e7a660f799ece8bdfc5964e553953e9592059269106a7ec16b803021",
+    "bytes": 6563
+  },
+  "artifact": {
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\sequence.html",
+    "sha256": "e5db56e20a38e5e476c1c65c94bdf7b779edd4b32fc8613cc39d6e7558c22135",
+    "bytes": 950036
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\sequence.finalize.json",
+    "summaryReceipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\sequence.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\sequence.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "10868337f8cc10ed7d87b1ae609a2aeb227cb35b",
+    "count": 11
+  },
+  "visualReview": "not-requested",
+  "durationMs": 7827,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "browser-check",
+  "evidenceKind": "automated-browser",
+  "status": "fail",
+  "visualReview": "not-requested",
+  "provenance": "current",
+  "deliveryReceiptId": "6e7ceb99-5034-4154-adad-a0b0a86bf9c0",
+  "artifact": {
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html",
+    "sha256": "cb29d53c008899d8349fe1fd84838944df80c99fc7d625d96ef65a06a799a5f5",
+    "bytes": 954702
+  },
+  "state": {
+    "detail": "read",
+    "motion": "still"
+  },
+  "chrome": {
+    "status": "available",
+    "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "diagnostics": [
+    {
+      "code": "viewer/temp-cleanup-incomplete",
+      "severity": "error",
+      "message": "Browser cleanup could not safely finish; inspect the reported retained path.",
+      "subject": {
+        "artifact": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\lifecycle.html"
+      },
+      "evidence": {
+        "reason": "Chrome did not exit; retained temporary profile \"C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8\".",
+        "retainedDirectory": "C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8"
+      },
+      "supportedFixes": [
+        "resolve the reported process or filesystem failure; verify directory ownership before manual cleanup"
+      ]
+    }
+  ],
+  "containment": {
+    "status": "fail",
+    "policy": "fit-or-reader-declared-readable-vertical-scroll",
+    "viewports": []
+  },
+  "themeStates": {
+    "status": "fail",
+    "viewports": []
+  },
+  "readability": {
+    "status": "fail",
+    "minimumProjectedNodeTextPx": 6,
+    "viewports": []
+  },
+  "viewerChrome": {
+    "status": "fail",
+    "viewports": []
+  },
+  "captures": {
+    "status": "not-requested",
+    "screenshots": [],
+    "contactSheet": null
+  },
+  "sidecars": {
+    "receipt": "lifecycle.browser-check.json",
+    "files": []
+  },
+  "error": "Chrome did not exit; retained temporary profile \"C:\\Users\\mahes\\AppData\\Local\\Temp\\archify-visual-check-profile-inAkm8\"."
+}

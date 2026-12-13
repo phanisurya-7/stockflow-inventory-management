@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "92e18f93-e54d-4f79-b34f-037d5240499e",
+  "status": "current",
+  "command": "deliver",
+  "type": "sequence",
+  "input": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\.archify\\sequence-stockflow-20261213-223300\\candidate.json",
+  "output": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\sequence.html",
+  "specification": {
+    "sha256": "d7101669e7a660f799ece8bdfc5964e553953e9592059269106a7ec16b803021",
+    "bytes": 6563
+  },
+  "artifact": {
+    "sha256": "e5db56e20a38e5e476c1c65c94bdf7b779edd4b32fc8613cc39d6e7558c22135",
+    "bytes": 950036
+  }
+}

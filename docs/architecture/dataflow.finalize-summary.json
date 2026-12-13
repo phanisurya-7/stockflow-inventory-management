@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "dataflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\.archify\\dataflow-stockflow-20261213-223300\\candidate.json",
+    "sha256": "8c2e1de65daa5304dbcd9c27c58af701a4b2802f367bf3dc3584e45287e16ca2",
+    "bytes": 6972
+  },
+  "artifact": {
+    "path": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\dataflow.html",
+    "sha256": "f571d088ef729036b045e81a5b27ab981edb4782b36115ab51bc95fb44fa19f9",
+    "bytes": 952147
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\dataflow.finalize.json",
+    "summaryReceipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\dataflow.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\mahes\\OneDrive\\Desktop\\python ST\\wexa_ai\\stockflow-inventory-management\\docs\\architecture\\dataflow.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "10868337f8cc10ed7d87b1ae609a2aeb227cb35b",
+    "count": 15
+  },
+  "visualReview": "not-requested",
+  "durationMs": 6759,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}
